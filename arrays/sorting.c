@@ -7,10 +7,12 @@ int main() {
 
     printf("enter array limit");
     scanf("%d", &lim);
+    
     printf("enter array");
     for(i = 0; i < lim; i++) {
         scanf("%d", &arr[i]);
     }
+
     for(i = 0; i < lim-1; i++) {
         for(j=i+1; j<lim; j++) {
             if(arr[i]>arr[j]) {
