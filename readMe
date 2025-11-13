@@ -1,0 +1,8 @@
+/*
+
+*****COMPILATION*****
+A computer program that translate C code into machine code.
+
+Hello.c ---> C Compiler (checking the program is there any error or not) ---> Hello.exe (machine code).
+
+*/
